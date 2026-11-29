@@ -1,2 +1,2 @@
-# S6
-S4  updated
+# S4
+According to template 
