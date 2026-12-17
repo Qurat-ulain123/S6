@@ -142,34 +142,6 @@ h1 {
     margin-bottom: 0.8rem;
 }
 
-.background-image-card {
-    min-height: 280px;
-    background-image:
-        linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)),
-        url("image/1.jpg");
-    background-size: cover;
-    background-position: center;
-}
-
-.grayscale-image,
-.clickable-image {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}
-
-.grayscale-image {
-    filter: grayscale(100%);
-}
-
-.clickable-card a {
-    display: block;
-}
-
-.clickable-card a:hover .clickable-image {
-    opacity: 0.85;
-}
-
 .card:nth-child(1) {
     border-top: 4px solid var(--blue);
 }
@@ -186,6 +158,22 @@ footer {
     padding: 2rem 0;
     background-color: var(--dark);
     color: var(--light);
+}
+
+.grayscale-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  filter: grayscale(100%);
+}
+
+#card1 {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url(images/seaview.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    padding: 20px;
 }
 
 @media (max-width: 700px) {
